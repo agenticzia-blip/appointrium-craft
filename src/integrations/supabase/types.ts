@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.17"
+    PostgrestVersion: "17.1"
   }
   public: {
     Tables: {
@@ -30,6 +30,7 @@ export type Database = {
           phone_number: string | null
           student_id: string
         }
+        ComputedFields: never
         Insert: {
           background_details?: string | null
           created_at?: string
@@ -67,7 +68,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      generate_student_id: { Args: never; Returns: string }
+      generate_student_id: { Args: Record<PropertyKey, never>; Returns: string }
       submit_student_application: {
         Args: {
           p_current_city: string
