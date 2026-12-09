@@ -11,7 +11,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 
 const WEBHOOK_URL = "https://ziauddin121233.app.n8n.cloud/webhook/ziaishave$12000before8sep";
 
-const PLAN_OPTIONS = ["Starter (PKR 10,000)", "Professional (PKR 30,000)", "Elite (PKR 60,000)"] as const;
+const PLAN_OPTIONS = ["Quick-Scale (PKR 10,000)", "Growth Catalyst (PKR 30,000)", "Scale (PKR 60,000)", "Enterprise (PKR 200,000 — 1-on-1 Zoom call required)"] as const;
 
 const schema = z.object({
   full_name: z.string().trim().min(1, "Required").max(120),

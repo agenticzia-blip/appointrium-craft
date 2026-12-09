@@ -4,6 +4,8 @@ import ScrollReveal from "@/components/ScrollReveal";
 import { CheckCircle, Crown, ArrowRight } from "lucide-react";
 import { pricingPlans, getPlanFeatures } from "@/data/pricingPlans";
 
+const enterpriseConsultationUrl = `https://wa.me/923078462895?text=${encodeURIComponent("Hi AgenticMyze, I would like to discuss the Enterprise package and arrange a 1-on-1 Zoom call with the business owner.")}`;
+
 const PricingSection = ({ courses = false }: { courses?: boolean }) => (
   <section className="section-padding text-center">
     <div className="container-narrow">
@@ -12,12 +14,12 @@ const PricingSection = ({ courses = false }: { courses?: boolean }) => (
           {courses ? "Choose Your" : "Courses"} <span className="serif-italic text-gradient">{courses ? "Program" : "Pricing."}</span>
         </h2>
         <p className="text-muted-foreground max-w-xl mx-auto mb-12">
-          One client-acquisition program. Recorded learning, done-for-you support, or a full agency launch.
+          One client-acquisition program, from recorded learning to a done-for-you business launch.
         </p>
-        <Button asChild variant="hero-outline" className="mb-12"><Link to="/course-roadmap">Course Contents & 45-Day Roadmap <ArrowRight className="w-4 h-4 ml-2" /></Link></Button>
+        <Button asChild variant="hero-outline" className="mb-12"><Link to="/course-roadmap">Course Contents & 60-Day Roadmap <ArrowRight className="w-4 h-4 ml-2" /></Link></Button>
       </ScrollReveal>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 max-w-7xl mx-auto">
         {pricingPlans.map((plan, i) => (
           <ScrollReveal key={plan.name} delay={i * 120}>
             <div
@@ -47,7 +49,11 @@ const PricingSection = ({ courses = false }: { courses?: boolean }) => (
                 ))}
               </div>
               <Button asChild variant={plan.recommended ? "hero" : "hero-outline"} className="w-full">
-                <Link to={`/payment?plan=${plan.slug}`}>Choose {plan.name}</Link>
+                {plan.slug === "enterprise" ? (
+                  <a href={enterpriseConsultationUrl} target="_blank" rel="noopener noreferrer">Request Enterprise Zoom Call</a>
+                ) : (
+                  <Link to={`/payment?plan=${plan.slug}`}>Choose {plan.name}</Link>
+                )}
               </Button>
             </div>
           </ScrollReveal>
@@ -58,7 +64,7 @@ const PricingSection = ({ courses = false }: { courses?: boolean }) => (
         <div className="glass-strong rounded-2xl p-8 mt-12 glow max-w-2xl mx-auto text-center">
           <p className="text-xl font-display font-semibold mb-2">From Business Pain Points to Paying Clients</p>
           <p className="text-muted-foreground">
-            Starter delivers the full program in 20 recorded lectures, without a client guarantee. Professional guarantees 1 client in 45 days; Elite guarantees 2 clients in 45 days. Both include a refund guarantee if results don't come.
+            Quick-Scale includes 20 recorded lectures. Growth Catalyst guarantees 1 client in 60 days; Scale guarantees 2 clients in 60 days. Enterprise is a separate, done-for-you business launch for eligible operators, with 5 clients guaranteed and a direct owner Zoom call.
           </p>
         </div>
       </ScrollReveal>

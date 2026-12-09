@@ -16,7 +16,7 @@ const Footer = () => (
             {[
               { label: "Home", path: "/" },
               { label: "Courses", path: "/courses" },
-              { label: "45-Day Roadmap", path: "/course-roadmap" },
+              { label: "60-Day Roadmap", path: "/course-roadmap" },
               { label: "Results", path: "/results" },
               { label: "Pricing", path: "/pricing" },
               { label: "Contact", path: "/contact" },

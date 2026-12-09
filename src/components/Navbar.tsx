@@ -5,9 +5,10 @@ import { Button } from "@/components/ui/button";
 import logo from "@/assets/agenticmyze-selected-logo.png.asset.json";
 
 const courseLinks = [
-  { label: "Starter", path: "/courses#starter" },
-  { label: "Professional", path: "/courses#professional" },
-  { label: "Elite", path: "/courses#elite" },
+  { label: "Quick-Scale", path: "/courses#starter" },
+  { label: "Growth Catalyst", path: "/courses#professional" },
+  { label: "Scale", path: "/courses#elite" },
+  { label: "Enterprise", path: "/courses#enterprise" },
 ];
 
 const navLinks = [

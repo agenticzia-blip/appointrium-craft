@@ -7,6 +7,7 @@ const BRAND = "AgenticMyze";
 type Meta = {
   title: string;
   description: string;
+  robots?: string;
   jsonLd?: object | object[];
 };
 
@@ -14,7 +15,7 @@ const META: Record<string, Meta> = {
   "/": {
     title: "AgenticMyze — Build AI Skills and Win Clients",
     description:
-      "Build an AI business with niche selection, Grand Slam Offers, AI systems, funnels, retention pricing, and client acquisition in a 45-day program.",
+      "Build an AI business with niche selection, Grand Slam Offers, AI systems, funnels, retention pricing, and client acquisition in a 60-day program.",
     jsonLd: {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -32,7 +33,7 @@ const META: Record<string, Meta> = {
           name: "Which packages include a client guarantee?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Professional includes 1 client guaranteed in 45 days and Elite includes 2 clients guaranteed in 45 days. Starter has no client guarantee.",
+            text: "Growth Catalyst includes 1 client guaranteed in 60 days and Scale includes 2 clients guaranteed in 60 days. Quick-Scale has no client guarantee. Enterprise guarantees 5 clients for established B2B businesses; speak with the owner about its timeframe.",
           },
         },
         {
@@ -40,7 +41,7 @@ const META: Record<string, Meta> = {
           name: "How much does it cost?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Plans start at PKR 10,000 for Starter. Professional is PKR 30,000 and Elite is PKR 60,000.",
+            text: "Quick-Scale is PKR 10,000, Growth Catalyst is PKR 30,000, Scale is PKR 60,000, and Enterprise is PKR 200,000.",
           },
         },
       ],
@@ -64,11 +65,11 @@ const META: Record<string, Meta> = {
   "/courses": {
     title: "Courses — AgenticMyze",
     description:
-      "Compare Starter, Professional, and Elite with full course contents, tools, support, prices, and 45-day client guarantees.",
+      "Compare Quick-Scale, Growth Catalyst, Scale, and Enterprise with full course contents, tools, support, prices, and client guarantees.",
   },
   "/course-roadmap": {
-    title: "45-Day Course Roadmap & Lecture Plan — AgenticMyze",
-    description: "Explore 20 core lectures and a full 45-day plan: onboarding, niche selection, offers, AI systems, funnels, pricing, acquisition, then appointments and closing only after day 30.",
+    title: "60-Day Course Roadmap & Lecture Plan — AgenticMyze",
+    description: "Explore 20 core lectures and a full 60-day plan: onboarding, niche selection, offers, AI systems, funnels, pricing, acquisition, then appointments and closing only after day 30.",
   },
   "/n8n-course": {
     title: "N8N Masterclass — AgenticMyze",
@@ -150,7 +151,7 @@ const META: Record<string, Meta> = {
   "/pricing": {
     title: "Pricing — AgenticMyze",
     description:
-      "Compare AgenticMyze Starter, Professional, and Elite plans, including package-specific 45-day client outcomes.",
+      "Compare AgenticMyze Quick-Scale, Growth Catalyst, Scale, and Enterprise packages, including client outcomes and the Enterprise business launch.",
   },
   "/contact": {
     title: "Contact — AgenticMyze",
@@ -163,6 +164,11 @@ const META: Record<string, Meta> = {
   "/student-form": {
     title: "Student Enrollment — AgenticMyze",
     description: "Apply to enroll at AgenticMyze. Fill in your details and receive your unique Student ID.",
+  },
+  "/staff-reporting-requests": {
+    title: "Staff Reporting & Requests — AgenticMyze",
+    description: "Submit staff reports, task updates, missed meeting notes, and leave requests.",
+    robots: "noindex, nofollow",
   },
   "/payment": {
     title: "Payment Details — AgenticMyze",
@@ -194,6 +200,7 @@ const SEO = () => {
     <Helmet>
       <title>{meta.title}</title>
       <meta name="description" content={meta.description} />
+      {meta.robots && <meta name="robots" content={meta.robots} />}
       <link rel="canonical" href={url} />
       <meta property="og:title" content={meta.title} />
       <meta property="og:description" content={meta.description} />

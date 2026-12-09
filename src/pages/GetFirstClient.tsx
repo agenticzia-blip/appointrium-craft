@@ -18,7 +18,7 @@ const steps = [
 
 const GetFirstClient = () => (
   <div>
-    <PageHero title="Get Your" highlight="First Client" subtitle="A complete system to find, pitch, and close AI automation clients with package-specific 45-day support." />
+    <PageHero title="Get Your" highlight="First Client" subtitle="A complete system to find, pitch, and close AI automation clients with package-specific 60-day support." />
     <section className="section-padding pt-8">
       <div className="container-narrow">
         <ScrollReveal>
@@ -36,8 +36,8 @@ const GetFirstClient = () => (
         </ScrollReveal>
         <ScrollReveal delay={150}>
           <div className="glass-strong rounded-2xl p-8 text-center glow">
-            <p className="text-xl font-display font-semibold mb-2">45-Day Client Outcomes</p>
-            <p className="text-muted-foreground">Professional includes 1 client; Elite includes 2 clients. Starter has no client guarantee.</p>
+            <p className="text-xl font-display font-semibold mb-2">60-Day Client Outcomes</p>
+            <p className="text-muted-foreground">Growth Catalyst includes 1 client; Scale includes 2 clients. Quick-Scale has no client guarantee.</p>
           </div>
         </ScrollReveal>
         <ScrollReveal delay={250}>

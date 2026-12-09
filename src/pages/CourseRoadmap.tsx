@@ -6,17 +6,25 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { courseDays, courseLectures, coursePhases } from "@/data/courseRoadmap";
 import { pricingPlans, getPlanFeatures } from "@/data/pricingPlans";
 
+const enterpriseConsultationUrl = `https://wa.me/923078462895?text=${encodeURIComponent("Hi AgenticMyze, I would like to discuss the Enterprise package and arrange a 1-on-1 Zoom call with the business owner.")}`;
+
+const getPlanSummary = (plan: (typeof pricingPlans)[number]) => {
+  if (plan.slug === "enterprise") return "Five clients guaranteed; no timeframe specified. Done-for-you launch after a direct owner Zoom call.";
+  if (plan.guaranteedClients === 0) return "20 recorded lectures. Self-paced, with no client guarantee or live classes.";
+  return `${plan.guaranteedClients} ${plan.guaranteedClients === 1 ? "client" : "clients"} guaranteed in ${plan.guaranteeDays} days. Done-for-you support & live mentorship.`;
+};
+
 const CourseRoadmap = () => (
   <div>
     <section className="section-padding pt-32 pb-12">
       <div className="max-w-5xl mx-auto">
-        <p className="flex items-center gap-2 text-sm text-muted-foreground mb-6"><CalendarDays className="w-4 h-4" strokeWidth={1.5} /> 45 days · 20 core lectures · One focused program</p>
+        <p className="flex items-center gap-2 text-sm text-muted-foreground mb-6"><CalendarDays className="w-4 h-4" strokeWidth={1.5} /> 60 days · 20 core lectures · One focused program</p>
         <h1 className="font-display font-bold text-4xl md:text-5xl leading-[1.2] mb-6">AI Business &<br /><span className="serif-italic text-gradient">Client Acquisition Program</span></h1>
         <p className="text-muted-foreground text-lg max-w-2xl mb-8">Choose a niche around real business pain, create a Grand Slam Offer, develop AI systems, build funnels, and close clients.</p>
         <Button asChild variant="hero-outline"><Link to="/pricing">Compare Packages <ArrowRight className="w-4 h-4 ml-2" /></Link></Button>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 border-y border-border py-6 mt-10">
           <div><BookOpen className="w-6 h-6 opacity-60 mb-3" strokeWidth={1.5} /><p className="font-semibold">Days 1–30</p><p className="text-sm text-muted-foreground mt-1">Learn, build & prepare to sell</p></div>
-          <div><Target className="w-6 h-6 opacity-60 mb-3" strokeWidth={1.5} /><p className="font-semibold">Days 31–45</p><p className="text-sm text-muted-foreground mt-1">Appointments & closing only</p></div>
+          <div><Target className="w-6 h-6 opacity-60 mb-3" strokeWidth={1.5} /><p className="font-semibold">Days 31–60</p><p className="text-sm text-muted-foreground mt-1">Appointments & closing only</p></div>
           <div><CheckCircle className="w-6 h-6 opacity-60 mb-3" strokeWidth={1.5} /><p className="font-semibold">n8n as a supporting skill</p><p className="text-sm text-muted-foreground mt-1">Build the systems behind your offer</p></div>
         </div>
       </div>
@@ -27,7 +35,7 @@ const CourseRoadmap = () => (
         <div className="lg:col-span-3 min-w-0">
           <Tabs defaultValue="schedule">
             <TabsList className="mb-6 w-full sm:w-auto">
-              <TabsTrigger value="schedule" className="flex-1 gap-2"><CalendarDays className="w-4 h-4" /> 45-Day Roadmap</TabsTrigger>
+              <TabsTrigger value="schedule" className="flex-1 gap-2"><CalendarDays className="w-4 h-4" /> 60-Day Roadmap</TabsTrigger>
               <TabsTrigger value="lectures" className="flex-1 gap-2"><BookOpen className="w-4 h-4" /> 20 Lectures</TabsTrigger>
             </TabsList>
             <TabsContent value="schedule">
@@ -62,7 +70,7 @@ const CourseRoadmap = () => (
             </TabsContent>
             <TabsContent value="lectures">
               <h2 className="text-2xl font-display font-bold mb-2">Core lecture contents</h2>
-              <p className="text-sm text-muted-foreground mb-6">Starter includes these 20 recorded lectures. Professional and Elite add done-for-you support, live mentorship, and their client guarantees.</p>
+              <p className="text-sm text-muted-foreground mb-6">Quick-Scale includes these 20 recorded lectures. Growth Catalyst and Scale add done-for-you support, live mentorship, and their client guarantees.</p>
               <ol className="divide-y divide-border">
                 {courseLectures.map((lecture, index) => (
                   <li key={lecture} className="py-4 flex gap-4"><span className="text-muted-foreground w-7 shrink-0 tabular-nums">{String(index + 1).padStart(2, "0")}</span><span className="font-medium text-sm">{lecture}</span></li>
@@ -78,14 +86,14 @@ const CourseRoadmap = () => (
               {pricingPlans.map((plan) => (
                 <div key={plan.slug} className="py-4 first:pt-0">
                   <p className="font-semibold flex flex-wrap justify-between gap-2"><span>{plan.name}</span><span className="text-muted-foreground text-sm">PKR {plan.price}</span></p>
-                  <p className="text-sm text-muted-foreground mt-2">{plan.guaranteedClients === 0 ? "20 recorded lectures. Self-paced, with no client guarantee or live classes." : `${plan.guaranteedClients} ${plan.guaranteedClients === 1 ? "client" : "clients"} guaranteed in ${plan.guaranteeDays} days. Done-for-you support & live mentorship.`}</p>
+                  <p className="text-sm text-muted-foreground mt-2">{getPlanSummary(plan)}</p>
                   {plan.refundGuarantee && <p className="text-sm text-muted-foreground mt-2">Refund guarantee if results don't come.</p>}
                    <ul className="space-y-3 my-4">
                      {getPlanFeatures(plan).map((feature) => (
                        <li key={feature} className="flex gap-2 text-sm text-muted-foreground"><CheckCircle className="w-4 h-4 shrink-0 mt-0.5 opacity-60" /><span>{feature}</span></li>
                      ))}
                    </ul>
-                   <Button asChild variant="hero-outline" className="w-full"><Link to={`/payment?plan=${plan.slug}`}>Choose {plan.name} <ArrowRight className="w-4 h-4 ml-2" /></Link></Button>
+                   <Button asChild variant="hero-outline" className="w-full">{plan.slug === "enterprise" ? <a href={enterpriseConsultationUrl} target="_blank" rel="noopener noreferrer">Request Enterprise Zoom Call <ArrowRight className="w-4 h-4 ml-2" /></a> : <Link to={`/payment?plan=${plan.slug}`}>Choose {plan.name} <ArrowRight className="w-4 h-4 ml-2" /></Link>}</Button>
                 </div>
               ))}
             </div>

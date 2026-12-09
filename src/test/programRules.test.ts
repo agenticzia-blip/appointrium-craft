@@ -35,7 +35,7 @@ describe("program package rules", () => {
   });
 });
 
-describe("45-day course schedule", () => {
+describe("60-day course schedule", () => {
   it("includes every day from 1 through 60 exactly once", () => {
     expect(courseDays.map((day) => day.day)).toEqual(Array.from({ length: 60 }, (_, index) => index + 1));
   });

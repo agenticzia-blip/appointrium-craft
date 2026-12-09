@@ -1,6 +1,6 @@
 # AgenticMyze
 
-> AgenticMyze's main product is the AI Business & Client Acquisition Program: pain-point niche selection, Grand Slam Offers, AI systems, funnel building, retention pricing, acquisition systems, and closing. n8n is a supporting skill. Starter includes 20 recorded lectures without a client guarantee; Professional guarantees 1 client in 45 days; Elite guarantees 2 clients in 45 days. Professional and Elite include a refund guarantee if results do not come. All tiers include 20+ results and testimonials access.
+> AgenticMyze's packages are Quick-Scale (PKR 10,000; 20 recorded lectures, no client guarantee), Growth Catalyst (PKR 30,000; 1 client guaranteed in 60 days), Scale (PKR 60,000; 2 clients guaranteed in 60 days), and Enterprise (PKR 200,000; a done-for-you business launch with 5 clients guaranteed and a direct 1:1 Zoom call with the business owner). Enterprise is for established, revenue-generating agencies, accounting firms, medical billing companies, BPOs, and other B2B businesses—not marketing agencies; some physical businesses such as import/export may also fit. No Enterprise guarantee timeframe is specified. The core program covers pain-point niche selection, Grand Slam Offers, AI systems, funnel building, retention pricing, acquisition systems, and closing; n8n is a supporting skill.
 
 ## Pages
 
@@ -8,8 +8,8 @@
 - [About](/about): Who we are and how the academy works.
 - [Why AI](/why-ai): Why AI automation is a high-demand skill right now.
 - [What Is AI Automation](/what-is-ai-automation): Beginner-friendly intro to AI automation.
-- [Courses](/courses): Complete Starter, Professional, and Elite package details, including lessons, tools, support, and guarantees.
-- [45-Day Course Roadmap](/course-roadmap): 20 lectures and days 1–45, starting with onboarding. Days 31–45 contain appointments and closing only.
+- [Courses](/courses): Full Quick-Scale, Growth Catalyst, Scale, and Enterprise package details, including lessons, tools, support, guarantees, and Enterprise eligibility.
+- [60-Day Course Roadmap](/course-roadmap): 20 lectures and days 1–60, starting with onboarding. Days 31–60 contain appointments and closing only.
 - [N8N Course](/n8n-course): Master N8N workflow automation end-to-end.
 - [AI Agents Course](/ai-agents-course): Build intelligent AI agents for real business problems.
 - [Voice Agents](/voice-agents): Build AI voice agents for calls and support.
@@ -20,7 +20,7 @@
 - [Appointment Funnels](/appoint-funnels): High-converting appointment funnels.
 - [Tools](/tools): Tools and platforms you'll master.
 - [Results](/results): Student wins and case studies.
-- [Pricing](/pricing): Starter, Professional, and Elite plans.
+- [Pricing](/pricing): Quick-Scale, Growth Catalyst, Scale, and Enterprise plans.
 - [Payment](/payment): Package payment instructions and WhatsApp receipt confirmation.
 - [Contact](/contact): Reach us on WhatsApp or email.
 

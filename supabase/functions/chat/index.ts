@@ -32,10 +32,11 @@ serve(async (req) => {
 
 Key info:
 - AgenticMyze's main product is the AI Business & Client Acquisition Program: pain-point niche selection, Grand Slam Offer, AI systems development, funnel building, retention-focused pricing, client acquisition systems, and Client Closing Masterclass. N8N learning is a supporting skill, not the main product.
-- Pricing: Starter PKR 10,000 | Professional PKR 30,000 (recommended) | Elite PKR 60,000
-- Starter includes 20 recorded lectures and has no done-for-you delivery, live classes, or client guarantee. Professional includes 1 client guaranteed in 45 days; Elite includes 2 clients guaranteed in 45 days. Both guaranteed tiers include a refund guarantee if results do not come, 20% revenue share per converted client, and live mentorship. All tiers include 20+ results and testimonials access.
-- Course roadmap at /course-roadmap: onboarding on day 1, progressive learning and building through day 30, then appointments and closing only on days 31–45.
-- Courses page shows complete Starter, Professional, and Elite package details. Supporting skills include AI agents, voice agents, WhatsApp automation, client acquisition, and appointment funnels.
+- Pricing: Quick-Scale PKR 10,000 | Growth Catalyst PKR 30,000 (recommended) | Scale PKR 60,000 | Enterprise PKR 200,000
+- Quick-Scale includes 20 recorded lectures and has no done-for-you delivery, live classes, or client guarantee. Growth Catalyst includes 1 client guaranteed in 60 days; Scale includes 2 clients guaranteed in 60 days. Both include a refund guarantee if results do not come, 20% revenue share per converted client, and live mentorship. All education tiers include 20+ results and testimonials access.
+- Enterprise is a done-for-you business launch for established, revenue-generating agencies, accounting firms, medical billing businesses, BPOs, and other B2B businesses; it is not intended for marketing agencies. It guarantees 5 clients with no timeframe stated and requires a direct 1-on-1 Zoom call with the business owner.
+- Course roadmap at /course-roadmap: onboarding on day 1, progressive learning and building through day 30, then appointments and closing only on days 31–60.
+- Courses page shows complete Quick-Scale, Growth Catalyst, Scale, and Enterprise details. Supporting skills include AI agents, voice agents, WhatsApp automation, client acquisition, and appointment funnels.
 - No coding experience needed
 - Contact: agenticmyze@gmail.com or WhatsApp +923078462895, also available via the website contact page.
 

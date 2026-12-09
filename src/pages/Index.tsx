@@ -18,7 +18,7 @@ import {
 "@/components/ui/accordion";
 
 const courses = [
-{ icon: BookOpen, title: "45-Day Client Acquisition Program", desc: "Niche, offer, AI systems, funnels, pricing, acquisition & closing.", path: "/course-roadmap" },
+{ icon: BookOpen, title: "60-Day Client Acquisition Program", desc: "Niche, offer, AI systems, funnels, pricing, acquisition & closing.", path: "/course-roadmap" },
 { icon: Bot, title: "AI Agents Course", desc: "Solution-based AI agents for real-world businesses.", path: "/ai-agents-course" },
 { icon: Phone, title: "Voice Agents Program", desc: "Build AI receptionists, cold callers & more.", path: "/voice-agents" },
 { icon: MessageSquare, title: "WhatsApp Automation", desc: "Automate client communication at scale.", path: "/whatsapp-automation" },
@@ -28,11 +28,11 @@ const courses = [
 
 const faqs = [
 { q: "Do I need coding experience?", a: "No. Our courses are designed for complete beginners. We teach you everything from scratch using no-code and low-code tools like N8N." },
-{ q: "How long does it take to get results?", a: "Professional includes 1 client guaranteed in 45 days, while Elite includes 2 clients guaranteed in 45 days. Starter has no client guarantee." },
+{ q: "How long does it take to get results?", a: "Growth Catalyst guarantees 1 client in 60 days, while Scale guarantees 2 clients in 60 days. Quick-Scale has no client guarantee. Enterprise guarantees 5 clients for established businesses; discuss the launch on a 1-on-1 Zoom call with the business owner." },
 { q: "What tools will I learn?", a: "N8N, AI agents, voice calling systems, WhatsApp automation, GoHighLevel, and complete funnel-building systems." },
 { q: "Is this a SaaS product?", a: "No. AgenticMyze is a course-based program. You learn real skills, build real systems, and get real clients." },
 { q: "Can I access courses on mobile?", a: "Yes. All course content is accessible on any device, anytime." },
-{ q: "What is the refund policy?", a: "The Professional package includes a refund guarantee if results do not come. Package terms are shown clearly on the pricing page." }];
+{ q: "What is the refund policy?", a: "The Growth Catalyst and Scale packages include a refund guarantee if results do not come. Package terms are shown clearly on the pricing page." }];
 
 
 const Index = () => {
@@ -43,7 +43,7 @@ const Index = () => {
         <div className="container-narrow text-center">
           <ScrollReveal>
             <div className="inline-flex items-center gap-2 glass rounded-full px-5 py-2 mb-8">
-              <span className="text-sm font-display font-medium text-foreground">Up to 2 Clients in 45 Days</span>
+              <span className="text-sm font-display font-medium text-foreground">Up to 2 Clients in 60 Days</span>
               <span>⚡</span>
             </div>
           </ScrollReveal>
@@ -65,12 +65,12 @@ const Index = () => {
                 <Link to="/courses">Explore Courses <ArrowRight className="w-4 h-4" /></Link>
               </Button>
               <Button asChild variant="hero-outline" size="default" className="justify-center rounded-full h-12 w-full sm:w-auto sm:h-11 px-7 text-sm">
-                <Link to="/course-roadmap">45-Day Roadmap</Link>
+                <Link to="/course-roadmap">60-Day Roadmap</Link>
               </Button>
             </div>
           </ScrollReveal>
           <ScrollReveal delay={400}>
-            <p className="mt-10 text-xs uppercase tracking-[0.25em] text-muted-foreground font-display">PACKAGE-SPECIFIC 45-DAY CLIENT OUTCOMES
+            <p className="mt-10 text-xs uppercase tracking-[0.25em] text-muted-foreground font-display">PACKAGE-SPECIFIC CLIENT OUTCOMES
 
             </p>
           </ScrollReveal>
@@ -109,7 +109,7 @@ const Index = () => {
 
       <section className="section-padding border-y border-border">
         <div className="container-narrow">
-          <p className="text-sm text-muted-foreground mb-3">Your 45-day journey</p>
+          <p className="text-sm text-muted-foreground mb-3">Your 60-day journey</p>
           <h2 className="text-3xl md:text-4xl font-display font-bold mb-8">From Onboarding to <span className="serif-italic text-gradient">Closing Clients</span></h2>
           <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
             {coursePhases.map((phase) => (
@@ -119,7 +119,7 @@ const Index = () => {
               </li>
             ))}
           </ol>
-          <p className="text-muted-foreground mb-6">Onboarding on day 1. Learn and build through day 30. Days 31–45 focus only on appointments and closing.</p>
+          <p className="text-muted-foreground mb-6">Onboarding on day 1. Learn and build through day 30. Days 31–60 focus only on appointments and closing.</p>
           <Button asChild variant="hero-outline"><Link to="/course-roadmap">View the Full Day-by-Day Roadmap <ArrowRight className="w-4 h-4 ml-2" /></Link></Button>
         </div>
       </section>
@@ -176,7 +176,7 @@ const Index = () => {
                 Results Built Into <span className="serif-italic text-gradient">Your Package</span>
               </h2>
               <p className="text-xl md:text-2xl font-display font-semibold mb-4">
-                Professional includes 1 client in 45 days. Elite includes 2 clients in 45 days.
+                Growth Catalyst includes 1 client in 60 days. Scale includes 2 clients in 60 days. Enterprise guarantees 5 clients with a direct owner Zoom call.
               </p>
               <p className="text-muted-foreground max-w-lg mx-auto mb-2">
                 Choose the support level that matches how quickly you want to launch.

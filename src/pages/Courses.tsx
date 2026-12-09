@@ -3,7 +3,7 @@ import PricingSection from "@/components/PricingSection";
 
 const Courses = () => (
   <div>
-    <PageHero title="Starter, Professional" highlight="& Elite" subtitle="The complete client-acquisition program. Compare every lesson, tool, support option, and client guarantee below." />
+    <PageHero title="Quick-Scale, Growth Catalyst" highlight="Scale & Enterprise" subtitle="Compare the full course packages and the done-for-you Enterprise business launch." />
     <PricingSection courses />
   </div>
 );

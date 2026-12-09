@@ -14,6 +14,40 @@ export type Database = {
   }
   public: {
     Tables: {
+      staff_requests: {
+        Row: {
+          created_at: string
+          email: string
+          id: string
+          name: string
+          number: string
+          reason: string
+          request_type: string
+          task_reference: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          email: string
+          id?: string
+          name: string
+          number: string
+          reason: string
+          request_type: string
+          task_reference?: string
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          id?: string
+          name?: string
+          number?: string
+          reason?: string
+          request_type?: string
+          task_reference?: string
+        }
+        Relationships: []
+      }
       student_applications: {
         Row: {
           background_details: string | null
