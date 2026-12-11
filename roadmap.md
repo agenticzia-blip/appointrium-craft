@@ -1,5 +1,6 @@
 # Roadmap
 
+- [x] Connect student enrollment submissions to the provided Google Sheet while retaining existing notification delivery
 - [x] Replace the 45-day offer with a 60-day offer across package details and course schedule
 - [x] Build Staff Reporting & Requests submission page with secure private submissions
 - [ ] Import the task list into Staff Reporting & Requests after access to the provided spreadsheet is restored

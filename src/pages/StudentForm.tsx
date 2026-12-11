@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { z } from "zod";
+import { FunctionsHttpError } from "@supabase/supabase-js";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -8,8 +9,6 @@ import { Label } from "@/components/ui/label";
 import { toast } from "sonner";
 import { Copy, CheckCircle2, Check } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
-
-const WEBHOOK_URL = "https://ziauddin121233.app.n8n.cloud/webhook/ziaishave$12000before8sep";
 
 const PLAN_OPTIONS = ["Quick-Scale (PKR 10,000)", "Growth Catalyst (PKR 30,000)", "Scale (PKR 60,000)", "Enterprise (PKR 200,000 — 1-on-1 Zoom call required)"] as const;
 
@@ -104,12 +103,13 @@ const StudentForm = () => {
     };
 
     try {
-      await fetch(WEBHOOK_URL, {
-        method: "POST",
-        headers: { "Content-Type": "text/plain;charset=UTF-8" },
-        mode: "no-cors",
-        body: JSON.stringify(payload),
-      });
+      const { data, error } = await supabase.functions.invoke("student-enrollment", { body: payload });
+      if (error) {
+        const details = error instanceof FunctionsHttpError ? await error.context.text() : error.message;
+        console.error("Student enrollment delivery failed:", details);
+        throw new Error("Enrollment could not be saved to the Google Sheet.");
+      }
+      if (data?.success !== true) throw new Error("Enrollment could not be saved to the Google Sheet.");
 
       void supabase
         .from("student_applications")
@@ -132,7 +132,11 @@ const StudentForm = () => {
 
       window.scrollTo({ top: 0, behavior: "smooth" });
       setStudentId(newStudentId);
-      toast.success("Submitted successfully! Copy your Student ID.");
+      if (data.webhookDelivered === false) {
+        toast.warning("Saved successfully, but we couldn't send the notification.");
+      } else {
+        toast.success("Submitted successfully! Copy your Student ID.");
+      }
     } catch (err) {
       console.error("Webhook delivery failed", err);
       toast.error("Submission failed. Please try again.");
